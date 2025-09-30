@@ -1,0 +1,32 @@
+:root {
+  --primary-dark: #0d2a40;
+  --primary-green: #14b8a6; /* Teal color for buttons */
+  --secondary-blue: #374151; /* Darker button color */
+  --background-light: #f8f9fa;
+  --text-light: #ffffff;
+  --text-dark: #1f2937;
+  --border-light: #e5e7eb;
+  font-family: 'Poppins', sans-serif; /* A good font choice for this UI */
+}
+
+body {
+  margin: 0;
+  background-color: var(--background-light);
+  color: var(--text-dark);
+}
+
+.app-container {
+  /* --- FIX: Enforce a fixed width --- */
+  width: 480px; 
+  max-width: 100%; /* Ensures it shrinks on smaller screens */
+  
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+  background-color: var(--text-light);
+  box-shadow: 0 0 20px rgba(0,0,0,0.05);
+
+  /* --- FIX: Prevent internal content from causing scrolling --- */
+  overflow: hidden;
+}
+

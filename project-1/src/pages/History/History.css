@@ -1,0 +1,72 @@
+/* History.css */
+.history-container {
+  padding-top: 1rem;
+}
+
+.history-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+  position: relative;
+  justify-content: center;
+}
+
+.history-header h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--primary-green);
+  margin: 0;
+}
+
+.back-btn {
+  position: absolute;
+  left: 0;
+  background: none;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.history-table {
+  width: 100%;
+}
+
+.table-header, .table-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 0.5fr;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.table-header {
+  background-color: #4b5563; /* Header color from mockup */
+  color: white;
+  font-weight: 500;
+  padding: 1rem;
+}
+
+.table-header span:last-child, .table-row button {
+  text-align: center;
+}
+
+.table-body {
+  background-color: #e5e7eb; /* Light grey for rows */
+}
+
+.table-row {
+  border-bottom: 1px solid #d1d5db; /* Separator lines */
+  padding: 1rem;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.download-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #4b5563;
+  width: 100%;
+}

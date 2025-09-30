@@ -1,0 +1,118 @@
+/* The main container no longer needs to manage a fixed height */
+.upload-page-container {
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Top Section: Title and Drop Zone --- */
+.upload-top-section {
+  flex-shrink: 0;
+}
+
+.page-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.drop-zone {
+  border: 2px dashed var(--border-light);
+  border-radius: 12px;
+  padding: 2rem;
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.drop-zone.dragging {
+  background-color: #eefcfa;
+  border-color: var(--primary-green);
+}
+
+.drop-zone-icon {
+  font-size: 2.5rem;
+  color: var(--primary-green);
+  margin-bottom: 1rem;
+}
+
+.drop-zone p {
+  margin: 0;
+  font-size: 1rem;
+  color: #6b7280;
+}
+
+.browse-link {
+  color: var(--primary-green);
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.supported-formats {
+  display: block;
+  font-size: 0.8rem;
+  color: #9ca3af;
+  margin-top: 0.5rem;
+}
+
+/* --- Bottom Section: File List and Button --- */
+/* FIX: This section now flows naturally instead of trying to fill space */
+.upload-bottom-section {
+  margin-top: 2rem;
+}
+
+.file-list-wrapper h3 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+}
+
+.file-icon {
+  font-size: 1.25rem;
+  color: var(--secondary-blue);
+  margin-right: 1rem;
+}
+
+.file-name {
+  font-size: 0.9rem;
+  flex-grow: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #9ca3af;
+  cursor: pointer;
+  font-size: 1rem;
+  padding-left: 1rem;
+}
+
+.verify-btn {
+  /* This button now appears directly after the list */
+  margin-top: 1.5rem;
+  width: 100%; /* Make the button full-width for better appearance */
+  padding: 1rem;
+  border-radius: 12px;
+  border: none;
+  background-color: var(--secondary-blue);
+  color: var(--text-light);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
